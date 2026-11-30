@@ -1,8 +1,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// sections/FAQ.jsx — Domande Frequenti, Samilla Loft (versione italiana)
+// sections/FAQ.jsx: Domande Frequenti, Samilla Loft (versione italiana)
 //
 // File unico: dati (array qanda) + componente React.
-// Stile: usa le variabili CSS native del sito (index.css) — Cormorant
+// Stile: usa le variabili CSS native del sito (index.css), Cormorant
 // Garamond / DM Sans, gold su navy, design Style 13. Nessun colore hardcoded.
 //
 // Coerenza obbligatoria con: FAQPage schema in index.html, blocco noscript,
