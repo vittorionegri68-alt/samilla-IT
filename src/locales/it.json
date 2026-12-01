@@ -41,7 +41,7 @@
       {
         "icon": "🚴",
         "titolo": "Biciclette incluse",
-        "desc": "Esplora Rimini in bici — due biciclette a disposizione"
+        "desc": "Esplora Rimini in bici, due biciclette a disposizione"
       },
       {
         "icon": "❄️",
@@ -51,7 +51,7 @@
       {
         "icon": "📶",
         "titolo": "Wi-Fi veloce",
-        "desc": "Connessione fibra inclusa — ideale per smart working"
+        "desc": "Connessione fibra inclusa, ideale per smart working"
       },
       {
         "icon": "🍽️",
@@ -81,11 +81,11 @@
     "cards": [
       {
         "titolo": "La spiaggia a due passi",
-        "desc": "Samilla Loft è a 2 minuti a piedi dalla spiaggia. Svegliati, prendi le bici e raggiungi il mare — la giornata perfetta inizia così."
+        "desc": "Samilla Loft è a 2 minuti a piedi dalla spiaggia. Svegliati, prendi le bici e raggiungi il mare: la giornata perfetta inizia così."
       },
       {
         "titolo": "Rimini oltre la riviera",
-        "desc": "A pochi minuti dal loft trovi il Tempio Malatestiano, l'Arco d'Augusto e la Piazza Cavour — duemila anni di storia a portata di bicicletta."
+        "desc": "A pochi minuti dal loft trovi il Tempio Malatestiano, l'Arco d'Augusto e la Piazza Cavour: duemila anni di storia a portata di bicicletta."
       },
       {
         "titolo": "La Romagna nel piatto",
@@ -186,8 +186,8 @@
   "host": {
     "label": "I Tuoi Host",
     "titolo": "Anna e Cesare",
-    "nome": "Anna e Cesare — Lucea Collection",
-    "bio": "Siamo Anna e Cesare, i fondatori di Lucea Collection. Gestiamo con cura una selezione di appartamenti vacanze in Romagna, ognuno scelto per la sua posizione, il comfort e l'autenticità. Per noi ogni ospite è unico, e il nostro obiettivo è che tu ti senta a casa — o meglio, ancora più a tuo agio.",
+    "nome": "Anna e Cesare, Lucea Collection",
+    "bio": "Siamo Anna e Cesare, i fondatori di Lucea Collection. Gestiamo con cura una selezione di appartamenti vacanze in Romagna, ognuno scelto per la sua posizione, il comfort e l'autenticità. Per noi ogni ospite è unico, e il nostro obiettivo è che tu ti senta a casa, o meglio, ancora più a tuo agio.",
     "badge": "Superhost",
     "stats": [
       {

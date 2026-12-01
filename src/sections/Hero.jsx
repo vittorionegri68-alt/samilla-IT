@@ -21,7 +21,7 @@ export default function Hero() {
 
   return (
     <section ref={ref} style={{ minHeight: '100vh', display: 'grid', gridTemplateColumns: '1fr 1fr' }} className="split-grid">
-      {/* Left — testo */}
+      {/* Left: testo */}
       <div style={{
         display: 'flex', flexDirection: 'column', justifyContent: 'center',
         padding: 'clamp(80px, 10vw, 120px) clamp(32px, 6vw, 80px)',
@@ -76,16 +76,16 @@ export default function Hero() {
                 <div style={{ fontFamily: 'var(--font-heading)', fontSize: '1.8rem', fontWeight: 500, color: '#1a3a5c', lineHeight: 1 }}>{s.val}</div>
                 <div style={{ fontSize: '0.72rem', color: '#9a8f84', marginTop: 4, fontWeight: 400, letterSpacing: '0.06em' }}>{s.label}</div>
               </div>
-            ))}
+           ))}
           </div>
         </div>
       </div>
 
-      {/* Right — immagine full-bleed */}
+      {/* Right: immagine full-bleed */}
       <div style={{ position: 'relative', minHeight: '100vh', overflow: 'hidden' }} className="reveal">
         <img
           src={IMG_HERO}
-          alt="Samilla Loft Rimini — vista sulla spiaggia"
+          alt="Samilla Loft Rimini, vista sulla spiaggia"
           loading="eager"
           style={{
             position: 'absolute', inset: 0, width: '100%', height: '100%',
@@ -110,10 +110,10 @@ export default function Hero() {
 
       <style>{`
         @media (max-width: 900px) {
-          .split-grid { grid-template-columns: 1fr !important; }
-          .split-grid > div:last-child { min-height: 60vw !important; }
+.split-grid { grid-template-columns: 1fr !important; }
+.split-grid > div:last-child { min-height: 60vw !important; }
         }
       `}</style>
     </section>
-  );
+ );
 }
